@@ -1,6 +1,6 @@
 # NetBeans-Calculator
 A calculator application using NetBeans IDE.
-- Download and put the application folder in the NetBeansProjects folder if you have already installed NetBeans IDE
+- Put the application folder in the NetBeansProjects folder if you already installed NetBeans IDE
 - To run the application, run CalculatorGui.form from the "Calculator" folder in NetBeans IDE
 
 Screenshot:
